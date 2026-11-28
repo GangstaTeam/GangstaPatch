@@ -2,6 +2,8 @@
 [![Download Latest Release](https://img.shields.io/github/v/release/GangstaTeam/GangstaPatch?display_name=release&label=Download%20latest%20release&color=21abc7)](https://github.com/GangstaTeam/GangstaPatch/releases/latest/download/GangstaPatch.asi)&nbsp;
 [![Changelog](https://img.shields.io/badge/Changelog-ED1459)](CHANGELOG.md)&nbsp;
 
+[![LOGO](https://github.com/user-attachments/assets/da0ef879-bf83-44d1-aba5-bb49d0ee2c6a)](#)
+
 - Unofficial patch for v1.00.2 to make the game playable on modern systems and various improvements to the gameplay.
 - This patch will never have versioning because it's continuous work and latest build should be used as "stable" build.
 - If there is some issue/request just open new issue and fill out the predefined template.
