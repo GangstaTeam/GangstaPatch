@@ -1,5 +1,6 @@
 ## GangstaPatch
 [![Download Latest Release](https://img.shields.io/github/v/release/GangstaTeam/GangstaPatch?display_name=release&label=Download%20latest%20release&color=21abc7)](https://github.com/GangstaTeam/GangstaPatch/releases/latest/download/GangstaPatch.asi)&nbsp;
+[![Downloads](https://img.shields.io/github/downloads/GangstaTeam/GangstaPatch/total?label=Total%20Downloads&color=ED1459)](#)
 [![Changelog](https://img.shields.io/badge/Changelog-ED1459)](CHANGELOG.md)&nbsp;
 
 [![LOGO](https://github.com/user-attachments/assets/da0ef879-bf83-44d1-aba5-bb49d0ee2c6a)](#)
