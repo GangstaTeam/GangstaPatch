@@ -2,6 +2,9 @@
 
 - All updates related to GangstaPatch will be documented in this file.
 
+## 2026-12-11
+### Fixed
+- Game crashing when an audio stream has an invalid format (e.g. on the freeway bridge in the Gaspar Gomez mission).
 ## 2026-11-16
 ### Fixed
 - Music, SFX & Dialogue volumes not being saved between game sessions.

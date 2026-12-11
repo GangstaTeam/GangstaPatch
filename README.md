@@ -179,6 +179,7 @@ DebugMenu=0             ; Shows debug option in the pause menu.
     - Shaders with alpha been incorrectly rendered.
     - Rage state fix rage depletion on high FPS.
     - Game crashing when closing it.
+    - Game crashing when an audio stream has an invalid format (e.g. on the freeway bridge in the Gaspar Gomez mission).
     - Mouse cursor staying visible in-game when used with plugins that change mouse input mode.
     - Controller buttons not working on non-English Windows.
     - Controller buttons being shifted with virtual controllers (Xidi, etc...).
