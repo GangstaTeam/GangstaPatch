@@ -5,6 +5,7 @@
 ## 2026-12-26
 ### Fixed
 - Game crashing at startup when used together with the latest FusionFix.
+- FusionFix character highlights not showing (GangstaPatch's blood fix is now skipped when FusionFix is installed).
 ## 2026-12-11
 ### Fixed
 - Game crashing when an audio stream has an invalid format (e.g. on the freeway bridge in the Gaspar Gomez mission).
